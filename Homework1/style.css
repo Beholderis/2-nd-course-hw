@@ -1,124 +1,451 @@
 @charset "UTF-8";
-
-body {
-    font-family: "Montserrat", "Arial";
+html {
+  scroll-behavior: smooth;
 }
 
-input, button, a {
-    font-family: "Montserrat", "Arial";
+body {
+  font-family: "Montserrat", "Arial";
+}
+
+input,
+button,
+a {
+  font-family: "Montserrat", "Arial";
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .center {
-    padding-left: calc(50% - 600px);
-    padding-right: calc(50% - 600px);
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
 }
 
-/*Добро пожаловать*/
+/*Добро пожаловать...*/
 .hero-page {
-    background-image: url(./img/bg-hero-page.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    height: 800px;
-    position: relative;
+  background-image: url(./img/bg-hero-page.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+  position: relative;
+  z-index: 10;
 }
 
 .star {
-    position: absolute;
-    z-index: 1;
+  position: absolute;
+  z-index: 0;
 }
 
 .star-big {
-    top: 0%;
-    right: 0%;
+  top: 0%;
+  right: 0%;
 }
 
 .star-1 {
-    top: 10%;
-    left: 10%;
+  top: 10%;
+  left: 10%;
 }
 
 .star-2 {
-    top: 7%;
-    left: 17%;
+  top: 7%;
+  left: 17%;
 }
 
 .star-3 {
-    bottom: 28%;
-    right: 27%;
+  bottom: 28%;
+  right: 27%;
 }
 
 .star-4 {
-    bottom: 14%;
-    right: 20%;
+  bottom: 14%;
+  right: 20%;
+}
+
+.star-mobile-big {
+  display: none;
+}
+
+.star-mobile-1 {
+  display: none;
+}
+
+.star-mobile-2 {
+  display: none;
+}
+
+.star-mobile-3 {
+  display: none;
+}
+
+.star-mobile-4 {
+  display: none;
 }
 
 .hero-page__content {
-    color: black;
-    height: 358px;
-    max-width: 770px;
-    padding-top: 197px;
+  color: black;
+  height: 358px;
+  max-width: 770px;
+  padding-top: 197px;
+  position: relative;
+  z-index: 10;
 }
 
 .hero-page__title {
-    max-width: 769px;
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 64px;
-    line-height: 100%;
-    letter-spacing: 0px;
-    vertical-align: middle;
+  max-width: 769px;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
 }
 
 .hero-page__intro {
-    font-weight: 400;
-    font-style: Regular;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    vertical-align: middle;
-    padding-top: 24px;
-    padding-bottom: 48px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  padding-top: 24px;
+  padding-bottom: 48px;
 }
 
 .bold-text {
-    font-weight: 600;
-    font-style: SemiBold;
+  font-weight: 600;
+  font-style: SemiBold;
 }
 
 .button {
-    display: inline-block;
-    text-decoration: none;
-    font-weight: 600;
-    font-style: SemiBold;
-    font-size: 24px;
-    line-height: 142%;
-    text-align: center;
-    background: #202027;
-    border: 1px solid black;
-    box-sizing: border-box;
-    border-radius: 60px;
-    width: 100%;
-    color: #FFFFFF;
-    transition: background-color 0.5s ease, color 0.5s ease;
-    height: 66px;
-    max-width: 247px;
-    opacity: 1;
-    gap: 10px;
-    padding-top: 16px;
-    padding-right: 28px;
-    padding-bottom: 16px;
-    padding-left: 28px;
-    cursor: pointer;
-
-    &:hover {
-        background-color: white;
-        color: black;
-    }
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 142%;
+  text-align: center;
+  background: #202027;
+  border: 1px solid black;
+  box-sizing: border-box;
+  border-radius: 60px;
+  width: 100%;
+  color: #FFFFFF;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  height: 66px;
+  max-width: 247px;
+  opacity: 1;
+  gap: 10px;
+  padding-top: 16px;
+  padding-right: 28px;
+  padding-bottom: 16px;
+  padding-left: 28px;
+  cursor: pointer;
 }
+.button:hover {
+  background-color: white;
+  color: black;
+}
+
+.button-mobile {
+  display: none;
+}
+
+/* Об играх */
+.about-games {
+  background-color: #202027;
+  position: relative;
+  overflow: hidden;
+}
+.about-games .about-games__header {
+  padding-top: 94px;
+}
+.about-games .about-games__title {
+  color: #ffffff;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+.about-games .about-games__description {
+  color: #ffffff;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  padding-top: 24px;
+}
+
+.ag-star-1 {
+  top: 770px;
+  left: 25px;
+}
+
+.ag-star-2 {
+  top: 822px;
+  left: 40px;
+}
+
+.ag-star-3 {
+  top: 77px;
+  right: 142px;
+}
+
+.games {
+  padding-top: 72px;
+  margin-bottom: 50px;
+  display: flex;
+  gap: 32px;
+  align-items: start;
+}
+
+.games__column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+}
+
+.games__product {
+  display: flex;
+  flex-direction: column;
+}
+
+.games__card {
+  background-color: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 10;
+}
+.games__card:hover {
+  transform: scale(1.04);
+}
+
+.games-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.games-info {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.games__name {
+  background-color: #F7F7F7;
+  color: #202027;
+  opacity: 1;
+  border-radius: 52.58px;
+  padding-top: 8px;
+  padding-right: 16px;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: 0px;
+  vertical-align: bottom;
+}
+
+.games-title {
+  color: #202027;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+
+.about-games-mobile {
+  display: none;
+}
+
+.footer {
+  background-color: #BDED35;
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer__text {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+@media (max-width: 767px) {
+  .center {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .about-games {
+    display: none;
+  }
+  .hero-page__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 147px;
+  }
+  .hero-page__title {
+    font-size: 40px;
+    text-align: center;
+    vertical-align: middle;
+    max-width: 270px;
+  }
+  .hero-page .hero-page__intro br {
+    display: none;
+  }
+  .hero-page__intro {
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    max-width: 296px;
+    padding-bottom: 36px;
+  }
+  .hero-page .bold-text {
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+  }
+  .button {
+    font-size: 16px;
+    height: 55px;
+    width: 100%;
+    max-width: 285px;
+  }
+  .button-desktop {
+    display: none;
+  }
+  .button-mobile {
+    display: inline-block;
+  }
+  .button:hover {
+    background-color: #202027;
+    color: #FFFFFF;
+  }
+  .star-big {
+    display: none;
+  }
+  .star-1 {
+    display: none;
+  }
+  .star-2 {
+    display: none;
+  }
+  .star-3 {
+    display: none;
+  }
+  .star-4 {
+    display: none;
+  }
+  .star-mobile-big {
+    display: inline;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+  }
+  .star-mobile-1 {
+    display: inline;
+    top: 97px;
+    left: 37px;
+  }
+  .star-mobile-2 {
+    display: inline;
+    top: 64px;
+    left: 91px;
+  }
+  .star-mobile-3 {
+    display: inline;
+    bottom: 125px;
+    right: 86px;
+  }
+  .star-mobile-4 {
+    display: inline;
+    bottom: 79px;
+    right: 34px;
+  }
+  .about-games-mobile {
+    background-color: #202027;
+    display: block;
+  }
+  .about-games-mobile__intro {
+    padding-top: 48px;
+  }
+  .about-games-mobile__title {
+    color: #FFFFFF;
+    font-size: 40px;
+  }
+  .about-games-mobile .games-mobile {
+    padding-top: 48px;
+    padding-bottom: 10px;
+    display: grid;
+    gap: 24px;
+    justify-items: center;
+    grid-template-columns: 1fr;
+  }
+  .about-games-mobile .games__product {
+    display: grid;
+    width: 100%;
+  }
+  .about-games-mobile .games__card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .about-games-mobile .games-info {
+    padding: 29px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+  }
+  .about-games-mobile .games-title {
+    color: #202027;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+  }
+  .about-games-mobile .games__description {
+    color: #000000;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+  }
+  .footer {
+    height: 100px;
+  }
+  .footer__text {
+    font-size: 16px;
+  }
+}/*# sourceMappingURL=style.css.map */
