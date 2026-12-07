@@ -6,6 +6,9 @@
   .about-games {
     display: none;
   }
+  .hero-page {
+    height: 700px;
+  }
   .hero-page__content {
     display: flex;
     flex-direction: column;
@@ -84,12 +87,12 @@
   }
   .star-mobile-3 {
     display: inline;
-    bottom: 125px;
+    bottom: 145px;
     right: 86px;
   }
   .star-mobile-4 {
     display: inline;
-    bottom: 79px;
+    bottom: 100px;
     right: 34px;
   }
   .about-games-mobile {
