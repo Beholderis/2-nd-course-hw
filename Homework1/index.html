@@ -33,9 +33,9 @@
     <div class="hero-page__content">
       <h1 class="hero-page__title">Добро пожаловать<br>на мой сайт мини-игр</h1>
       <p class="hero-page__intro">Тебе предстоит пройти несколько увлекательных игр. <br>Если готов, нажимай «<span
-          class="bold-text">Поехали!</span>» и <span class="bold-text">приступай.</span></p>
-      <a class="button button-desktop" href="#about-games">Поехали!</a>
-      <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+          class="hero-page__bold">Поехали!</span>» и <span class="hero-page__bold">приступай.</span></p>
+      <a class="button button_desktop" href="#about-games">Поехали!</a>
+      <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
     </div>
   </section>
 
@@ -58,21 +58,21 @@
         <div class="games__column">
           <!-- Карточка 1 -->
           <article class="games__product">
-            <a href="#" class="games__card">
-              <img src="./img/game1.jpg" alt="Угадай число" class="games-img">
-              <div class="games-info">
+            <a href="#Guess-the-number" class="games__card">
+              <img src="./img/game1.jpg" alt="Угадай число" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №1</span>
-                <h3 class="games-title">Угадай число</h3>
+                <h3 class="games__title">Угадай число</h3>
               </div>
             </a>
           </article>
           <!-- Карточка 4 -->
           <article class="games__product">
-            <a href="game4.html" class="games__card">
-              <img src="./img/game4.jpg" alt="Камень, ножницы, бумага" class="games-img">
-              <div class="games-info">
+            <a href="#Rock-paper-scissors" class="games__card">
+              <img src="./img/game4.jpg" alt="Камень, ножницы, бумага" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №4</span>
-                <h3 class="games-title">Камень,<br>ножницы,<br>бумага</h3>
+                <h3 class="games__title">Камень,<br>ножницы,<br>бумага</h3>
               </div>
             </a>
           </article>
@@ -82,21 +82,21 @@
         <div class="games__column">
           <!-- Карточка 2 -->
           <article class="games__product">
-            <a href="#" class="games__card">
-              <img src="./img/game2.jpg" alt="Простая арифметика" class="games-img">
-              <div class="games-info">
+            <a href="#Simple-arithmetic" class="games__card">
+              <img src="./img/game2.jpg" alt="Простая арифметика" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №2</span>
-                <h3 class="games-title">Простая арифметика</h3>
+                <h3 class="games__title">Простая арифметика</h3>
               </div>
             </a>
           </article>
           <!-- Карточка 5 -->
           <article class="games__product">
-            <a href="game5.html" class="games__card">
-              <img src="./img/game5.jpg" alt="Простая викторина" class="games-img">
-              <div class="games-info">
+            <a href="#Simple-quiz" class="games__card">
+              <img src="./img/game5.jpg" alt="Простая викторина" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №5</span>
-                <h3 class="games-title">Простая викторина</h3>
+                <h3 class="games__title">Простая викторина</h3>
               </div>
             </a>
           </article>
@@ -106,21 +106,21 @@
         <div class="games__column">
           <!-- Карточка 3 -->
           <article class="games__product">
-            <a href="game3.html" class="games__card">
-              <img src="./img/game3.jpg" alt="Переверни текст" class="games-img">
-              <div class="games-info">
+            <a href="#Reverse-text" class="games__card">
+              <img src="./img/game3.jpg" alt="Переверни текст" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №3</span>
-                <h3 class="games-title">Переверни текст</h3>
+                <h3 class="games__title">Переверни текст</h3>
               </div>
             </a>
           </article>
           <!-- Карточка 6 -->
           <article class="games__product">
-            <a href="game6.html" class="games__card">
-              <img src="./img/game6.jpg" alt="Генератор случайных цветов" class="games-img">
-              <div class="games-info">
+            <a href="#random-flower-generator" class="games__card">
+              <img src="./img/game6.jpg" alt="Генератор случайных цветов" class="games__img">
+              <div class="games__info">
                 <span class="games__name">Игра №6</span>
-                <h3 class="games-title">Генератор случайных цветов</h3>
+                <h3 class="games__title">Генератор случайных цветов</h3>
               </div>
             </a>
           </article>
@@ -130,8 +130,94 @@
     </div>
   </section>
 
+  <!-- Мини-игры -->
+  <section class="mini-games center" id="mini-games">
 
+    <img src="./img/m-g-star-1.svg" class="star m-g-star-1" alt="*">
+    <img src="./img/m-g-star-2.svg" class="star m-g-star-2" alt="*">
+    <img src="./img/m-g-star-3.svg" class="star m-g-star-3" alt="*">
+    <img src="./img/m-g-star-4.svg" class="star m-g-star-4" alt="*">
 
+    <h2 class="mini-games__title">Мини-игры</h2>
+
+    <div class="mini-games__list">
+
+      <!-- Карточка 1 -->
+      <article class="mini-card" id="Guess-the-number">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Угадай число</h3>
+          <p class="mini-card__desc">Попробуй угадать случайное число от 1 до 100.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game1.jpg" alt="Угадай число">
+        </div>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="mini-card" id="Simple-arithmetic">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Простая арифметика</h3>
+          <p class="mini-card__desc">Попробуй решить простые арифметические задачи.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game2.jpg" alt="Простая арифметика">
+        </div>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="mini-card" id="Reverse-text">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Переверни текст</h3>
+          <p class="mini-card__desc">Попробуй ввести текст, который будет перевернут.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game3.jpg" alt="Переверни текст">
+        </div>
+      </article>
+
+      <!-- Карточка 4 -->
+      <article class="mini-card" id="Rock-paper-scissors">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Камень, ножницы, бумага</h3>
+          <p class="mini-card__desc">Сыграй в популярную игру против компьютера.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game4.jpg" alt="Камень, ножницы, бумага">
+        </div>
+      </article>
+
+      <!-- Карточка 5 -->
+      <article class="mini-card" id="Simple-quiz">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Простая викторина</h3>
+          <p class="mini-card__desc">Отвечай на вопросы викторины с вариантами ответов.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game5.jpg" alt="Простая викторина">
+        </div>
+      </article>
+
+      <!-- Карточка 6 -->
+      <article class="mini-card" id="random-flower-generator">
+        <div class="mini-card__content">
+          <h3 class="mini-card__title">Генератор случайных цветов</h3>
+          <p class="mini-card__desc">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
+          <a href="#" class="button">Играть!</a>
+        </div>
+        <div class="mini-card__image">
+          <img src="./img/game6.jpg" alt="Генератор случайных цветов">
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Мини-игры мобильная версия -->
   <section class="about-games-mobile center" id="about-games-mobile">
 
     <div class="about-games-mobile__intro">
@@ -141,73 +227,73 @@
     <div class="games-mobile">
 
       <!-- Карточка 1 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game1.jpg" alt="Угадай число" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Угадай число</h3>
-            <p class="games__description">Попробуй угадать случайное число от 1 до 100.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game1.jpg" alt="Угадай число" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Угадай число</h3>
+            <p class="games-mobile__description">Попробуй угадать случайное число от 1 до 100.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
 
       <!-- Карточка 2 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game2.jpg" alt="Простая арифметика" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Простая арифметика</h3>
-            <p class="games__description">Попробуй решить простые арифметические задачи.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game2.jpg" alt="Простая арифметика" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Простая арифметика</h3>
+            <p class="games-mobile__description">Попробуй решить простые арифметические задачи.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
 
       <!-- Карточка 3 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game3.jpg" alt="Переверни текст" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Переверни текст</h3>
-            <p class="games__description">Попробуй ввести текст, который будет перевернут.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game3.jpg" alt="Переверни текст" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Переверни текст</h3>
+            <p class="games-mobile__description">Попробуй ввести текст, который будет перевернут.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
 
       <!-- Карточка 4 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game4.jpg" alt="Камень, ножницы, бумага" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Камень,<br>ножницы,<br>бумага</h3>
-            <p class="games__description">Сыграй в популярную игру против компьютера.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game4.jpg" alt="Камень, ножницы, бумага" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Камень,<br>ножницы,<br>бумага</h3>
+            <p class="games-mobile__description">Сыграй в популярную игру против компьютера.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
 
       <!-- Карточка 5 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game5.jpg" alt="Простая викторина" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Простая викторина</h3>
-            <p class="games__description">Отвечай на вопросы викторины с вариантами ответов.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game5.jpg" alt="Простая викторина" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Простая викторина</h3>
+            <p class="games-mobile__description">Отвечай на вопросы викторины с вариантами ответов.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
 
       <!-- Карточка 6 -->
-      <article class="games__product">
-        <div class="games__card">
-          <img src="./img/game6.jpg" alt="Генератор случайных цветов" class="games-img">
-          <div class="games-info">
-            <h3 class="games-title">Генератор случайных цветов</h3>
-            <p class="games__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
-            <a class="button button-mobile" href="#about-games-mobile">Поехали!</a>
+      <article class="games-mobile__product">
+        <div class="games-mobile__card">
+          <img src="./img/game6.jpg" alt="Генератор случайных цветов" class="games-mobile__img">
+          <div class="games-mobile__info">
+            <h3 class="games-mobile__title">Генератор случайных цветов</h3>
+            <p class="games-mobile__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
+            <a class="button button_mobile" href="#about-games-mobile">Поехали!</a>
           </div>
         </div>
       </article>
@@ -221,7 +307,7 @@
     </div>
   </footer>
 
-  <!-- <script src="./hw-1.js"></script> -->
+  <!-- <script src="./hw-2.js"></script> -->
 </body>
 
 </html>

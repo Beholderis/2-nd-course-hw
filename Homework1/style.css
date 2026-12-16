@@ -115,7 +115,7 @@ a {
   padding-bottom: 48px;
 }
 
-.bold-text {
+.hero-page__bold {
   font-weight: 600;
   font-style: SemiBold;
 }
@@ -150,7 +150,7 @@ a {
   color: black;
 }
 
-.button-mobile {
+.button_mobile {
   display: none;
 }
 
@@ -195,7 +195,7 @@ a {
 
 .ag-star-3 {
   top: 77px;
-  right: 142px;
+  right: 0;
 }
 
 .games {
@@ -233,13 +233,13 @@ a {
   transform: scale(1.04);
 }
 
-.games-img {
+.games__img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.games-info {
+.games__info {
   padding: 32px;
   display: flex;
   flex-direction: column;
@@ -264,7 +264,7 @@ a {
   vertical-align: bottom;
 }
 
-.games-title {
+.games__title {
   color: #202027;
   font-weight: 700;
   font-style: Bold;
@@ -272,10 +272,100 @@ a {
   line-height: 100%;
   letter-spacing: 0px;
   vertical-align: middle;
+  margin-bottom: 15px;
 }
 
 .about-games-mobile {
   display: none;
+}
+
+/* Мини-игры */
+.mini-games {
+  background-color: #202027;
+  padding-top: 48px;
+  padding-bottom: 144px;
+  position: relative;
+  overflow: hidden;
+}
+.mini-games .m-g-star-1 {
+  top: 93px;
+  right: 123px;
+}
+.mini-games .m-g-star-2 {
+  top: 126px;
+  right: 45px;
+}
+.mini-games .m-g-star-3 {
+  bottom: 45px;
+  right: 150px;
+}
+.mini-games .m-g-star-4 {
+  bottom: 65px;
+  right: 52px;
+}
+.mini-games__title {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  margin-bottom: 72px;
+}
+.mini-games__list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.mini-games .mini-card {
+  display: flex;
+  background-color: #FFFFFF;
+  border-radius: 30px;
+  overflow: hidden;
+  min-height: 500px;
+}
+.mini-games .mini-card__content {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.mini-games .mini-card__title {
+  font-style: Bold;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  font-weight: 700;
+  color: #202027;
+  margin-bottom: 24px;
+  max-width: 300px;
+}
+.mini-games .mini-card__desc {
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  font-weight: 400;
+  color: #202027;
+  margin-bottom: 36px;
+  max-width: 90%;
+}
+.mini-games .mini-card__image {
+  width: 50%;
+  position: relative;
+}
+.mini-games .mini-card__image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.mini-games .mini-card:nth-child(even) {
+  flex-direction: row-reverse;
 }
 
 .footer {
@@ -301,6 +391,9 @@ a {
     padding-right: 16px;
   }
   .about-games {
+    display: none;
+  }
+  .mini-games {
     display: none;
   }
   .hero-page {
@@ -341,10 +434,10 @@ a {
     width: 100%;
     max-width: 285px;
   }
-  .button-desktop {
+  .button_desktop {
     display: none;
   }
-  .button-mobile {
+  .button_mobile {
     display: inline-block;
   }
   .button:hover {
@@ -411,15 +504,26 @@ a {
     justify-items: center;
     grid-template-columns: 1fr;
   }
-  .about-games-mobile .games__product {
+  .about-games-mobile .games-mobile__product {
     display: grid;
     width: 100%;
   }
-  .about-games-mobile .games__card:hover {
+  .about-games-mobile .games-mobile__card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    position: relative;
+    z-index: 10;
+  }
+  .about-games-mobile .games-mobile__card:hover {
     transform: none;
     box-shadow: none;
   }
-  .about-games-mobile .games-info {
+  .about-games-mobile .games-mobile__info {
     padding: 29px;
     display: flex;
     flex-direction: column;
@@ -427,7 +531,7 @@ a {
     gap: 16px;
     width: 100%;
   }
-  .about-games-mobile .games-title {
+  .about-games-mobile .games-mobile__title {
     color: #202027;
     font-weight: 700;
     font-style: Bold;
@@ -436,7 +540,7 @@ a {
     letter-spacing: 0px;
     vertical-align: middle;
   }
-  .about-games-mobile .games__description {
+  .about-games-mobile .games-mobile__description {
     color: #000000;
     font-weight: 400;
     font-style: Regular;
